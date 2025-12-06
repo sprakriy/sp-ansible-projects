@@ -1,0 +1,6 @@
+---
+# vars file for cmh_stop_couchbase_non_prod
+#[all:vars]
+ansible_connection: ssh
+ansible_user: sprakriy
+ansible_ssh_pass: 

@@ -1,0 +1,6 @@
+- name: Copy systemd service file to server
+  copy:
+    src: couchbase_add_server.service
+    dest: /etc/systemd/system
+    owner: root
+    group: root

@@ -1,0 +1,15 @@
+[Unit]
+Description = add the node and rebalance the couchbase node
+After = network.target
+
+[Service]
+Type=simple
+ExecStart=/etc/init.d/rebalance_add_server_rebalance.sh
+User=dbadmin
+#KillMode=process
+#Restart=on-failure
+#RestartSec=60s
+
+[Install]
+WantedBy=multi-user.target
+

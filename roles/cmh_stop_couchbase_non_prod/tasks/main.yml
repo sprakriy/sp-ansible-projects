@@ -1,0 +1,16 @@
+---
+# tasks file for add_cb_node
+- name: Copy systemd service file to server
+  copy:
+    src: cmh_stop_couchbase_non_prod.service 
+    dest: /etc/systemd/system
+    owner: root
+    group: root
+
+- name: Copy script to server
+  copy:
+    src: shutdown_couchbase.sh
+    dest: /etc/init.d
+    mode: 0755
+    owner: root
+    group: root

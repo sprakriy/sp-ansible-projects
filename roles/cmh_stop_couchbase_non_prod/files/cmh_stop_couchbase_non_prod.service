@@ -1,0 +1,11 @@
+[Service]
+Type=simple
+ExecStart=/etc/init.d/stop_couchbase.sh
+User=dbadmin
+#KillMode=process
+#Restart=on-failure
+#RestartSec=60s
+
+[Install]
+WantedBy=multi-user.target
+

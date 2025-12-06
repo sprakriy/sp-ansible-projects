@@ -1,0 +1,7 @@
+---
+# handlers file for cmh_stop_couchbase_non_prod
+- name: Start cmh_stop_couchbase_non_prod
+  systemd:
+    name: cmh_stop_couchbase_non_prod
+    state: started
+    enabled: yes

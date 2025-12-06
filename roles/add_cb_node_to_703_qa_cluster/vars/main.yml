@@ -1,0 +1,6 @@
+---
+# vars file for add_cb_node
+#[all:vars]
+ansible_connection: ssh
+ansible_user: dbadmin
+ansible_ssh_pass: dbadmin_qwE1@#

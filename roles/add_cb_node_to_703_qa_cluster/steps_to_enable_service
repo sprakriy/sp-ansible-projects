@@ -1,0 +1,2 @@
+[root@ip-10-221-235-229 system]# systemctl enable add_cb_node.service
+Created symlink from /etc/systemd/system/multi-user.target.wants/add_cb_node.service to /etc/systemd/system/add_cb_node.service.

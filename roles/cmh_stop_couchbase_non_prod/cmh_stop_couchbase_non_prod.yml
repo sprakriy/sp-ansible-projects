@@ -1,0 +1,5 @@
+- hosts: servers
+  become: yes
+  become_user: root
+  roles:
+    - ../cmh_stop_couchbase_non_prod

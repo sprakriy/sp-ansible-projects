@@ -1,0 +1,7 @@
+---
+# handlers file for add_cb_node
+- name: Start add_cb_node
+  systemd:
+    name: add_cb_node
+    state: started
+    enabled: yes

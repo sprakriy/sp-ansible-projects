@@ -1,0 +1,27 @@
+[ansible@AUS-LNDBANSCP-01 add_cb_node_to_703_qa_cluster]$ ansible-playbook -i hosts add_cb_node_703_qa.yml --extra-vars ansible_sudo_pass=dbadmin_qwE1@#
+
+PLAY [servers] *********************************************************************************************************
+
+TASK [Gathering Facts] *************************************************************************************************
+ok: [10.221.170.249]
+ok: [10.221.238.100]
+ok: [10.221.235.229]
+ok: [10.221.174.62]
+
+TASK [../add_cb_node_to_703_qa_cluster : Copy systemd service file to server] ******************************************
+changed: [10.221.235.229]
+changed: [10.221.174.62]
+changed: [10.221.238.100]
+changed: [10.221.170.249]
+
+TASK [../add_cb_node_to_703_qa_cluster : Copy script to server] ********************************************************
+changed: [10.221.170.249]
+changed: [10.221.238.100]
+changed: [10.221.235.229]
+changed: [10.221.174.62]
+
+PLAY RECAP *************************************************************************************************************
+10.221.170.249             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.221.174.62              : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.221.235.229             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.221.238.100             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

@@ -1,0 +1,7 @@
+---
+# handlers file for add_cb_node_to_703-cluster
+- name: Start add_cb_node_to_703-cluster
+  systemd:
+    name: add_cb_node_to_703-cluster
+    state: started
+    enabled: yes

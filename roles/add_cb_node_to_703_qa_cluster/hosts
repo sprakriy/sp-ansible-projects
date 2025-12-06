@@ -1,0 +1,9 @@
+[servers]
+10.221.170.249
+10.221.174.62
+10.221.238.100
+10.221.235.229
+[all:vars]
+ansible_connection=ssh
+ansible_user=dbadmin
+ansible_ssh_pass=dbadmin_qwE1@#

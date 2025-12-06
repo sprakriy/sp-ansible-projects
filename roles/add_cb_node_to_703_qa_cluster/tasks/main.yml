@@ -1,0 +1,21 @@
+---
+# tasks file for add_cb_node
+- name: Copy systemd service file to server
+  copy:
+    src: add_cb_node.service 
+    dest: /etc/systemd/system
+    owner: root
+    group: root
+
+- name: Copy script to server
+  copy:
+    src: rebalance_add_server_rebalance.sh
+    dest: /etc/init.d
+    mode: 0755
+    owner: root
+    group: root
+- name: Just force systemd to reread configs (2.4 and above)
+  ansible.builtin.systemd:
+    daemon_reload: yes
+- name: Run the command on the host to enable the service
+  command: systemctl enable add_cb_node.service

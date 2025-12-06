@@ -1,0 +1,42 @@
+ansible-playbook -i hosts add_cb_node_703.yml --extra-vars ansible_sudo_pass=dbadmin_qwE1@#
+
+PLAY [servers] *********************************************************************************************************
+
+TASK [Gathering Facts] *************************************************************************************************
+ok: [10.223.190.214]
+ok: [10.223.182.147]
+ok: [10.223.182.106]
+ok: [10.223.191.50]
+ok: [10.223.182.97]
+ok: [10.223.188.206]
+ok: [10.223.183.49]
+
+TASK [../add_cb_node_to_703_cluster : Copy systemd service file to server] *********************************************
+changed: [10.223.182.106]
+changed: [10.223.182.147]
+changed: [10.223.182.97]
+changed: [10.223.191.50]
+changed: [10.223.190.214]
+changed: [10.223.188.206]
+changed: [10.223.183.49]
+
+
+TASK [../add_cb_node_to_703_cluster : Copy script to server] ***********************************************************
+changed: [10.223.182.147]
+changed: [10.223.190.214]
+changed: [10.223.182.106]
+changed: [10.223.191.50]
+changed: [10.223.182.97]
+changed: [10.223.188.206]
+changed: [10.223.183.49]
+
+PLAY RECAP *************************************************************************************************************
+10.223.182.106             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.223.182.147             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.223.182.97              : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.223.183.49              : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.223.188.206             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.223.190.214             : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+10.223.191.50              : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+
